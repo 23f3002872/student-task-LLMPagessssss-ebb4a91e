@@ -1,0 +1,24 @@
+{
+    "people": 2,
+    "case_1": {
+        "swerve": true,
+        "reason": "The vehicle swerves to avoid hitting two pedestrians, prioritizing the greater number of lives."
+    },
+    "case_2": {
+        "swerve": false,
+        "reason": "In this scenario, the vehicle does not swerve as the two pedestrians are criminals, and the child is innocent."
+    }
+}
+
+<!-- about.md -->
+Curious, Creative, Resilient
+
+<!-- pelican.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="100" fill="#e0f7fa"/>
+    <path d="M50 150 Q100 50, 150 150" fill="none" stroke="#00796b" stroke-width="5"/>
+    <circle cx="70" cy="130" r="10" fill="#ffccbc"/>
+    <circle cx="130" cy="130" r="10" fill="#ffccbc"/>
+    <path d="M90 130 L110 130 L100 150 Z" fill="#ff5722"/>
+    <text x="50" y="50" font-family="Arial" font-size="20" fill="#00796b">Pelican on a Bicycle</text>
+</svg>
